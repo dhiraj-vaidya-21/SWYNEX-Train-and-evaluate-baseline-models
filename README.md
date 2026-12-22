@@ -19,3 +19,5 @@ Simulated customer churn baseline modeling using `practice-data.csv` (synthetic/
 - Small sample size (160 rows) leads to wide variance on test metrics.
 - `DummyClassifier(most_frequent)` yields 0 precision/recall/F1 on the minority churn class.
 - Logistic Regression at the default 0.5 threshold underperforms the majority baseline on accuracy (0.7812 vs. 0.8125) and has ROC-AUC = 0.3846.
+
+<img width="1600" height="632" alt="baseline_comparison" src="https://github.com/user-attachments/assets/56f185a9-5b7e-49b5-b52c-02956909ea1d" />
